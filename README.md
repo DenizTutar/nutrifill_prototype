@@ -2,7 +2,7 @@
 
 NutriFill, üniversite öğrencilerinin kampüs çevresinde bütçesine uygun ve besleyici yemeği bulmasını sağlayacak konum tabanlı bir mobil uygulamadır. Öğrenci harcamak istediği tutarı ve mesafeyi girer; uygulama ona mekânları değil, bu koşullara uyan yemekleri fiyatı ve tahmini besin değeriyle listeler.
 
-Bu depo, uygulamanın arkasında çalışacak **Bütçe-Besin Motoru**nun ilk prototipini içerir. Mobil uygulamanın kendisi henüz geliştirilmedi; bu kod, motorun temel fikrinin uçtan uca çalıştığını göstermek ve ilk sorunları ortaya çıkarmak için yazıldı.
+Bu depo, uygulamanın arkasında çalışacak **Bütçe-Besin Motoru**nun ilk prototipini içerir. Bu kod, motorun temel fikrinin uçtan uca çalıştığını göstermek ve ilk sorunları ortaya çıkarmak için yazıldı.
 
 > **Uyarı:** Bu prototipteki besin değerleri yaklaşık genel değerlerdir; tarif gramajları ve fiyatlar temsilîdir. Sonuçlar gerçek yemekleri yansıtmaz ve tıbbi ya da beslenme önerisi değildir.
 
